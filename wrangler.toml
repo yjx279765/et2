@@ -1,11 +1,7 @@
-name = "cf-worker-ws-dev-0415" # todo
-#name = "cf-worker-connect-test" # todo
-#main = "test/worker/cf-cdn-cgi-trace2.js"
-
-#main = "test/worker/worker-connect-test.js"
+name = "et2"
 main = "src/worker-vless.js"
 
 compatibility_date = "2024-04-15"
 
 [vars]
-# UUID = "example_dev_token"
+UUID = "8f2c7d41-3a95-4b6e-9c07-5d1e8a2f6b34"
