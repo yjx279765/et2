@@ -1,4 +1,4 @@
-// <!--GAMFC-->version base on commit fc82fcd6cddcdb7de3536ddae90cdab3a246a2b9, time is 2026-12-11 10:19:25 UTC<!--GAMFC-END-->.
+// <!--GAMFC-->version base on commit 25af19f411a8dd9af530ef944f9b7388476cf755, time is 2026-12-11 10:26:28 UTC<!--GAMFC-END-->.
 // @ts-ignore
 import { connect } from 'cloudflare:sockets';
 
